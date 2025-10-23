@@ -1,0 +1,422 @@
+{
+  "id": "1de31dae-5241-4b2d-a871-c08dcc60936c",
+  "appName": "ask_multiagent_brainstorm_systems",
+  "userId": "user",
+  "state": {},
+  "events": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "hi"
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-38fa573f-381e-470b-9f84-b18a3c6c87f0",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "65b3dcbf-bc89-435b-867a-e434e1b6aafa",
+      "timestamp": 1761259371.083048
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Hello! I'm here to help you brainstorm. What's the topic you'd like to explore today?\n"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 25,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 25
+          }
+        ],
+        "promptTokenCount": 480,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 480
+          }
+        ],
+        "totalTokenCount": 505
+      },
+      "avgLogprobs": -0.029644227027893065,
+      "invocationId": "e-38fa573f-381e-470b-9f84-b18a3c6c87f0",
+      "author": "brainstorming_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "33b08a34-b298-434b-abde-0421f5c9f02e",
+      "timestamp": 1761259371.084687
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "yes, today is a rainy day and I cannot decide if I should go out to gym or stay inside and have a calming coffee and work on my projects. I have a deadline coming up for the project but I also feel like being active today."
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-f86ea34c-fe2b-4440-9f95-4d76038a5d3e",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "1619808f-0199-4e7c-934c-38aa0b694548",
+      "timestamp": 1761259377.208118
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Okay, that's a classic dilemma! We can definitely brainstorm this.\n\nTo start, here are some mental models that might be helpful in making your decision:\n\n*   **80/20 Rule:** Focus on the activities that will give you the most significant results.\n*   **Inversion:** Instead of asking how to achieve a goal, ask how to fail at it.\n*   **First Principles Thinking:** Break down the situation into its fundamental parts and reason from there.\n\nWhich of these sounds most interesting to you, or is there another mental model you'd like to use?\n"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 125,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 125
+          }
+        ],
+        "promptTokenCount": 555,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 555
+          }
+        ],
+        "totalTokenCount": 680
+      },
+      "avgLogprobs": -0.10259874725341797,
+      "invocationId": "e-f86ea34c-fe2b-4440-9f95-4d76038a5d3e",
+      "author": "brainstorming_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "0f71d781-727b-42ae-8282-3855b8a2362e",
+      "timestamp": 1761259377.208926
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "lets start with '80/20 Rule'"
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-3168d49c-5320-4870-9349-061b9ccd4c25",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "caa77feb-baae-4012-904b-18a2e44c95b2",
+      "timestamp": 1761259405.535246
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Okay, let's apply the 80/20 Rule to your decision of going to the gym versus staying in to work on your projects.\n\nThe 80/20 Rule suggests that 80% of your results come from 20% of your efforts. In this context, we need to identify which activities (going to the gym or working on your project) will give you the most significant impact with the least amount of effort.\n\nHere are some questions to consider:\n\n*   **Project Impact:** Which 20% of the project tasks will contribute to 80% of its completion or success?\n*   **Gym Impact:** Which 20% of your gym workout will contribute to 80% of your fitness/well-being goals?\n*   **Time Investment:** How much time will each activity (high-impact project tasks vs. high-impact workout) take?\n*   **Consequences:** What are the consequences of not working on the project today? What are the consequences of skipping the gym?\n\nThink about these questions, and let me know your thoughts. This will help us determine where you should focus your energy today according to the 80/20 Rule.\n"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 255,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 255
+          }
+        ],
+        "promptTokenCount": 691,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 691
+          }
+        ],
+        "totalTokenCount": 946
+      },
+      "avgLogprobs": -0.09854775223077512,
+      "invocationId": "e-3168d49c-5320-4870-9349-061b9ccd4c25",
+      "author": "brainstorming_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "0f970148-5104-4d11-8b18-dcc1668d0dbd",
+      "timestamp": 1761259405.536239
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "in terms of project impact, I can try to have a deep session for one hour and it should give me a head start. For the gym impact I can do the basics of the workout in the home gym instead of the outside gym. that should help to raise my heart rate. Time investment of the high impact project can be up to 1 hour and for the high-impact workout it is about 1 hour as well. The consequences of not working on the project is that I would be more stressed tomorrow but consequences of not working out is having problem sleeping tonight. \n\ncan we discuss another mental_model as well ?"
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-df67e044-7822-49a6-9326-4744179b5c40",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "f8cad977-e9c1-4076-b77a-524dcec9ef17",
+      "timestamp": 1761259674.042145
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Okay, that's helpful. It sounds like you've identified key areas for both your project and your physical activity. Given that both have roughly the same time investment and have consequences for neglecting them, it's still a bit of a toss-up using *just* the 80/20 rule.\n\nLet's bring in another mental model. How about **Inversion**? This can help us look at the problem from a different angle. Instead of asking how to succeed, we ask how to fail.\n"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 109,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 109
+          }
+        ],
+        "promptTokenCount": 1073,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1073
+          }
+        ],
+        "totalTokenCount": 1182
+      },
+      "avgLogprobs": -0.15539386294303684,
+      "invocationId": "e-df67e044-7822-49a6-9326-4744179b5c40",
+      "author": "brainstorming_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "ebf9b996-74dc-4f42-a123-3268e782492b",
+      "timestamp": 1761259674.043028
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "lets instead use \"First principle thinking\""
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-98920a69-32f2-438b-87e2-0df7af3b7298",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "4e3822c3-71b9-4778-b6e1-de4ed82cfdd3",
+      "timestamp": 1761259714.083716
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Okay, let's use First Principles Thinking to analyze your dilemma. This approach involves breaking down the situation into its fundamental truths and reasoning from there to make a decision.\n\nHere are some questions to help us deconstruct the problem:\n\n*   **What is the core goal of working on the project?** (e.g., complete it by the deadline, achieve a certain level of quality, etc.)\n*   **What are the fundamental benefits of going to the gym?** (e.g., physical health, mental well-being, stress reduction, improved sleep, etc.)\n*   **What are the absolute necessities for working on the project effectively today?** (e.g., focused time, specific resources, quiet environment, etc.)\n*   **What are the non-negotiable elements for maintaining your well-being today?** (e.g., some form of physical activity, healthy meals, adequate rest, etc.)\n*   **What assumptions are you making about going to the gym versus working on the project?** (e.g., that the gym is the *only* way to exercise, that you need a long uninterrupted block of time to work on the project, etc.)\n\nBy breaking down the problem into these core elements, we can rebuild our understanding and make a more informed decision.\n"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 273,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 273
+          }
+        ],
+        "promptTokenCount": 1190,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1190
+          }
+        ],
+        "totalTokenCount": 1463
+      },
+      "avgLogprobs": -0.12787014748150613,
+      "invocationId": "e-98920a69-32f2-438b-87e2-0df7af3b7298",
+      "author": "brainstorming_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "c511749b-741e-47b8-9d2d-d077c804a8ea",
+      "timestamp": 1761259714.084616
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "- What is the core goal of working on the project? It is to publish one version of the project as soon as possible, no matter the quality.\n- What are the fundamental benefits of going to the gym?  physical and mental health\n- What are the absolute necessities for working on the project effectively today? being able to focus on the task for set time\n- What are the non-negotiable elements for maintaining your well-being today? getting fresh air, raise heart beat, maybe abs workout, shower at the end. \n- What assumptions are you making about going to the gym versus working on the project? I assume gym is the best place to run and workout even-though I have a home gym. I assume this project will be seen by many so I should refactor and clean it to perfection"
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-1ba9976a-861f-4a1d-a784-10baf7cfad24",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "13a9a085-6a85-4877-927b-a92fd60a8c01",
+      "timestamp": 1761259943.679755
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Okay, this is very helpful. Let's analyze your answers through the lens of First Principles Thinking:\n\n*   **Project Goal:** You want to publish a version quickly, regardless of quality. This suggests that *progress* is the most important thing right now.\n*   **Gym Benefits:** Physical and mental health are the core benefits.\n*   **Project Necessities:** Focused time is key.\n*   **Well-being Non-Negotiables:** Fresh air, raised heartbeat, abs workout, and a shower.\n*   **Assumptions:**\n    *   Gym is the *best* place to run/workout (even with a home gym).\n    *   The project needs to be perfect because many people will see it.\n\nNow, let's challenge those assumptions and rebuild from the first principles:\n\n*   **Can you get fresh air and raise your heartbeat without going to the gym?** (e.g., a quick run outside, even in the rain? A high-intensity workout at home?)\n*   **Does the project *really* need to be perfect for the first version?** (Since your goal is speed, can you release a basic version and iterate based on feedback?)\n\nBy questioning these assumptions, we can see if there are alternative solutions that satisfy both your project goals and your well-being needs. What are your thoughts on these questions? Can you adjust your plan based on these first principles?\n"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 298,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 298
+          }
+        ],
+        "promptTokenCount": 1629,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1629
+          }
+        ],
+        "totalTokenCount": 1927
+      },
+      "avgLogprobs": -0.10506059019357566,
+      "invocationId": "e-1ba9976a-861f-4a1d-a784-10baf7cfad24",
+      "author": "brainstorming_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "516c20d3-b374-4a6d-bc3d-b3bbd28fe0c0",
+      "timestamp": 1761259943.680704
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "- Can you get fresh air and raise your heartbeat without going to the gym?  I could fast walk in the rain or workout inside and run on the bike\n- Does the project really need to be perfect for the first version? I suppose so one version as long as it is clean enough works\n\nI am done brainstorming questions"
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-b4a0e133-e804-4ca6-921f-f975730f4c06",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "ba2a5053-774e-49d1-bd85-612b2629e610",
+      "timestamp": 1761260062.606151
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Okay, great! Based on our brainstorming session using the 80/20 Rule and First Principles Thinking, here are some potential insights:\n\n## Brainstorming Insights\n\n*   **Prioritize Project Progress:** Given your goal of publishing a version of the project quickly, focusing on the core tasks that drive progress is key. Aim for a focused work session, even if it's just for an hour.\n*   **Challenge Assumptions about Exercise:** You don't need to go to the gym to get fresh air and raise your heartbeat. Consider a quick walk in the rain or a high-intensity workout at home.\n*   **Embrace Imperfection (Initially):** The first version of your project doesn't need to be perfect. Focus on getting a functional, \"clean enough\" version out quickly.\n*   **Combine Activities:** Could you listen to a project-related podcast or audiobook while doing your cardio at home?\n\nBy applying these insights, you can address both your project deadline and your need for physical activity and well-being.\n"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 216,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 216
+          }
+        ],
+        "promptTokenCount": 1993,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1993
+          }
+        ],
+        "totalTokenCount": 2209
+      },
+      "avgLogprobs": -0.14507427038969817,
+      "invocationId": "e-b4a0e133-e804-4ca6-921f-f975730f4c06",
+      "author": "brainstorming_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "ea9fec39-5f46-4602-b9f2-a7707295c9e2",
+      "timestamp": 1761260062.60714
+    }
+  ],
+  "lastUpdateTime": 1761260062.60714
+}
